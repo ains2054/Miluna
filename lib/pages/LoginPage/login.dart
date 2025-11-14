@@ -37,7 +37,7 @@ class _LoginState extends State<Login> {
           mainAxisAlignment: MainAxisAlignment.center,
           crossAxisAlignment: CrossAxisAlignment.center,
           children: [
-            Text("Log In Miluna"),
+            Text("Log In"),
             SizedBox(height: 20,),
         
             //Input your Email
