@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_pc/pages/LoginPage/login.dart';
+import 'package:flutter_pc/pages/getStarted.dart';
 import 'package:flutter_pc/pages/homepage.dart';
 
 void main() {
@@ -12,8 +14,12 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-     
-      home: Homepage(),
+     debugShowCheckedModeBanner: false,
+      home: GetStarted(),
+      routes: {
+        '/homepage':(context) => Homepage(),
+        '/loginpage':(context) => Login(),
+      },
     );
   }
 }
